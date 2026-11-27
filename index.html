@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EMBER | Wood-fire kitchen (concept design)</title>
+<meta name="description" content="EMBER is a concept website for a wood-fire restaurant. A design draft by KAVREN, not a real restaurant.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2712%27 fill=%27%23ff5a1f%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="s.css">
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="#top">EMBER<i></i></a>
+  <nav><a href="#stack">The Stack</a><a href="#fire">The Fire</a><a href="#menu">Menu</a><a href="#book" class="btn sm">Reserve</a></nav>
+</header>
+
+<section class="hero" id="top">
+  <canvas id="embers" aria-hidden="true"></canvas>
+  <div class="hero__in">
+    <p class="eyebrow">Wood-fire kitchen / Concept draft</p>
+    <h1><span>FIRE.</span><span>SALT.</span><span class="hot">NOTHING ELSE.</span></h1>
+    <p class="lead">Everything on our menu touches live oak coals. Twelve seats at the counter, one fire, no shortcuts.</p>
+    <div class="cta"><a href="#book" class="btn">Book the counter</a><a href="#stack" class="btn ghost">See how it is built</a></div>
+  </div>
+  <div class="hero__disc" aria-hidden="true"><div class="disc"><b></b><b></b><b></b></div></div>
+  <div class="scrollhint">Scroll</div>
+</section>
+
+<section class="stack" id="stack">
+  <div class="stack__pin">
+    <div class="stack__txt">
+      <p class="eyebrow">Signature / 01</p>
+      <h2>Six layers.<br>One bite.</h2>
+      <ol id="layerlist">
+        <li><span>01</span><b>Charred flatbread</b><em>Stone-baked, brushed with smoked butter</em></li>
+        <li><span>02</span><b>Whipped garlic</b><em>Toum, lemon, a little ice water</em></li>
+        <li><span>03</span><b>Coal-roasted lamb</b><em>18 hours in cumin and pomegranate</em></li>
+        <li><span>04</span><b>Pickled red onion</b><em>Sumac, vinegar, time</em></li>
+        <li><span>05</span><b>Torn herbs</b><em>Parsley, mint, dill, picked that morning</em></li>
+        <li><span>06</span><b>Burnt chili oil</b><em>The last thing, the loudest thing</em></li>
+      </ol>
+    </div>
+    <div class="stack__scene" aria-hidden="true">
+      <div class="plate" id="plate">
+        <div class="layer l1"></div><div class="layer l2"></div><div class="layer l3"></div>
+        <div class="layer l4"></div><div class="layer l5"></div><div class="layer l6"></div>
+      </div>
+      <div class="stack__meter"><span id="meter">00</span>/06</div>
+    </div>
+  </div>
+</section>
+
+<section class="fire" id="fire">
+  <p class="eyebrow">The fire / 02</p>
+  <h2>We measure<br>in degrees.</h2>
+  <div class="stats">
+    <div><strong data-n="900">0</strong><sup>&deg;C</sup><p>Coal bed at service</p></div>
+    <div><strong data-n="18">0</strong><sup>h</sup><p>Marinade, no less</p></div>
+    <div><strong data-n="12">0</strong><sup>seats</sup><p>At the open counter</p></div>
+    <div><strong data-n="0">0</strong><sup>gas</sup><p>Not even for the pilot</p></div>
+  </div>
+  <div class="marquee" aria-hidden="true"><div><span>OAK &bull; OLIVE WOOD &bull; SEA SALT &bull; SUMAC &bull; SMOKE &bull; OAK &bull; OLIVE WOOD &bull; SEA SALT &bull; SUMAC &bull; SMOKE &bull; </span><span>OAK &bull; OLIVE WOOD &bull; SEA SALT &bull; SUMAC &bull; SMOKE &bull; OAK &bull; OLIVE WOOD &bull; SEA SALT &bull; SUMAC &bull; SMOKE &bull; </span></div></div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="menu__head"><p class="eyebrow">Menu / 03</p><h2>Pick your heat.</h2>
+    <div class="tabs" role="tablist"><button class="on" data-t="fire">Fire</button><button data-t="sea">Sea</button><button data-t="garden">Garden</button><button data-t="sweet">Sweet</button></div></div>
+  <ul class="items" id="items"></ul>
+  <p class="fine">Sample menu and prices for a design concept.</p>
+</section>
+
+<section class="book" id="book">
+  <div class="book__in">
+    <h2>Twelve seats.<br>Pick one.</h2>
+    <form id="rf" novalidate>
+      <label>Name<input required placeholder="Your name"></label>
+      <div class="row"><label>Date<input type="date"></label><label>Guests<select><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label></div>
+      <label>Time<select><option>7:00 pm</option><option>8:30 pm</option><option>10:00 pm</option></select></label>
+      <button class="btn" type="submit">Request a seat</button>
+      <p class="note" id="note">Demo form. Nothing is sent or saved.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="logo">EMBER<i></i></div>
+  <p>A concept design by KAVREN. EMBER is not a real restaurant and this is not a client commission. Names, menu and prices are placeholders.</p>
+</footer>
+<script src="s.js"></script>
+</body>
+</html>
